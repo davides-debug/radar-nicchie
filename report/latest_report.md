@@ -1,14 +1,14 @@
 # 🚀 Radar-Nicchie: Report Opportunità
-Data generazione: 2026-11-23 20:05:00
+Data generazione: 2026-11-30 21:10:33
 
 ## 🏆 Top 10 Nicchie per Opportunity Score
 | Posizione | Nicchia | Score | Var. WoW | Ultimo Aggiornamento |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | **personal finance** | 34.00 | N/A | 2026-11-23 20:04:59 |
-| 2 | **sustainable gardening** | 27.26 | N/A | 2026-11-23 20:04:59 |
-| 3 | **remote work tools** | 26.02 | N/A | 2026-11-23 20:04:59 |
-| 4 | **low-code automation** | 25.90 | N/A | 2026-11-23 20:04:59 |
-| 5 | **mental health for developers** | 25.00 | N/A | 2026-11-23 20:04:59 |
+| 1 | **personal finance** | 34.00 | N/A | 2026-11-30 21:10:33 |
+| 2 | **sustainable gardening** | 26.81 | N/A | 2026-11-30 21:10:33 |
+| 3 | **low-code automation** | 26.35 | N/A | 2026-11-30 21:10:33 |
+| 4 | **remote work tools** | 25.00 | N/A | 2026-11-30 21:10:33 |
+| 5 | **mental health for developers** | 25.00 | N/A | 2026-11-30 21:10:33 |
 
 ---
 *Nota: Lo score è calcolato combinando segnali da Google Trends, Reddit e Udemy.*
